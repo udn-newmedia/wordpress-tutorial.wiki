@@ -35,11 +35,11 @@ MAMP 是一款免費的本地伺服器架設工具，它能運行在 macOS 和 W
 - [覺得開發環境設定很麻煩嗎，用MAMP安裝就對了！](https://progressbar.tw/posts/27)
 - [開始利用MAMP設定WordPress開發環境](https://progressbar.tw/posts/31)
 
-首先，到 [MAMP 官網](https://www.mamp.info/en/)下載免費軟體，點擊「Free Download」：
+回到本教學。首先，到 [MAMP 官網](https://www.mamp.info/en/)下載免費軟體，點擊「Free Download」：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/1.png)
-| 圖 1 |
-| --- |
+
+_圖 1_
 
 接著進到下載頁面，選擇下載 Windows 版本：
 
@@ -190,6 +190,8 @@ _圖 20_
 _圖 21_
 
 Apache 的 port 被改成 8888，MySQL 則被改成 8889。**注意，以下教學將會使用「圖 21」的 port 號碼。**
+
+
 
 接下來，一樣看上方導覽頁，找到「Web Server」這行字，按下去：
 

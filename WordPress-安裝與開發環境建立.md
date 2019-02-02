@@ -38,8 +38,8 @@ MAMP 是一款免費的本地伺服器架設工具，它能運行在 macOS 和 W
 首先，到 [MAMP 官網](https://www.mamp.info/en/)下載免費軟體，點擊「Free Download」：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/1.png)
-
-_圖 1_
+| 圖 1 |
+| --- |
 
 接著進到下載頁面，選擇下載 Windows 版本：
 

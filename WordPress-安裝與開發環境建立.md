@@ -16,7 +16,6 @@
 主要有[網頁伺服器](https://zh.wikipedia.org/wiki/%E7%B6%B2%E9%A0%81%E4%BC%BA%E6%9C%8D%E5%99%A8)（Web Server）、[資料庫管理系統](https://zh.wikipedia.org/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F)（Database Management System）、[伺服端語言](http://blog.ywpu.me/2015/01/14-server-side-scripting-client-side.html)（Server-side Scripting）。
 
 不過，建立環境是一件相當麻煩的事，所幸已經有軟體幫我們打包好了，它是 MAMP。
-　
 
 ## 安裝 MAMP
 

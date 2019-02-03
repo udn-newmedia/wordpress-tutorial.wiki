@@ -10,7 +10,7 @@
 - 如何安裝 MAMP 架站工具，並利用 MAMP 安裝 WordPress。
 
 ```
-MAMP 版本：4.1
+MAMP 版本：4.1.0
 WordPress 版本：5.0.3
 ```
 

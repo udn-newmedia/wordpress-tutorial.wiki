@@ -16,14 +16,14 @@ WordPress 版本：5.0.3
 
 ### 目錄
 
-- [幹嘛在自己電腦架設 WordPress 開發環境？](#%E5%B9%B9%E5%98%9B%E5%9C%A8%E8%87%AA%E5%B7%B1%E9%9B%BB%E8%85%A6%E6%9E%B6%E8%A8%AD-wordpress-%E9%96%8B%E7%99%BC%E7%92%B0%E5%A2%83)
+- [在自己電腦架設 WordPress 開發環境？為什麼？](#%E5%9C%A8%E8%87%AA%E5%B7%B1%E9%9B%BB%E8%85%A6%E6%9E%B6%E8%A8%AD-wordpress-%E9%96%8B%E7%99%BC%E7%92%B0%E5%A2%83%E7%82%BA%E4%BB%80%E9%BA%BC)
 - [安裝 MAMP](#%E5%AE%89%E8%A3%9D-mamp)
 - [下載 WordPress](#%E4%B8%8B%E8%BC%89-wordpress)
 - [使用 MAMP 安裝 WordPress](#%E4%BD%BF%E7%94%A8-mamp-%E5%AE%89%E8%A3%9D-wordpress)
 　　
 <br />
 
-## 幹嘛在自己電腦架設 WordPress 開發環境？
+## 在自己電腦架設 WordPress 開發環境？為什麼？
 
 在開始製作佈景主題前，我們要先在自己電腦（本地端）上架設好 WordPress 開發環境。
 

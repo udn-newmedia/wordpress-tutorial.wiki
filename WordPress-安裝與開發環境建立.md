@@ -3,12 +3,14 @@
 讀完本章，你將學會：
 
 - 在本地端建立 WordPress 開發環境的原因；
-- 如何安裝 MAMP 架站工具，並利用 MAMP 安裝 WordPress；
+- 如何安裝 MAMP 架站工具，並利用 MAMP 安裝 WordPress。
 
 ```
 MAMP 版本：4.1
 WordPress 版本：5.0.3
 ```
+
+<br />
 
 ### 目錄
 
@@ -16,6 +18,8 @@ WordPress 版本：5.0.3
 - [安裝 MAMP](#%E5%AE%89%E8%A3%9D-mamp)
 - [下載 WordPress](#%E4%B8%8B%E8%BC%89-wordpress)
 - [使用 MAMP 安裝 WordPress](#%E4%BD%BF%E7%94%A8-mamp-%E5%AE%89%E8%A3%9D-wordpress)
+　　
+<br />
 
 ## 幹嘛在自己電腦架設 WordPress 開發環境？
 
@@ -37,6 +41,8 @@ WordPress 版本：5.0.3
 不過，建立環境是一件相當麻煩的事，所幸已經有軟體幫我們打包好了，它是 MAMP。
 
 [`^TOP^`](#)
+
+<br />
 
 ## 安裝 MAMP
 
@@ -141,6 +147,8 @@ MAMP 是一款免費的本地端伺服器架設工具，它能在 macOS、Window
 
 [`^TOP^`](#)
 
+<br />
+
 ## 下載 WordPress
 
 進入到 [WordPress 官網](https://wordpress.org/)（建議到英文網站，中文網站有時更新較慢），點擊右上按鈕「Get WordPress」，會進入到[下載頁面](https://wordpress.org/download/)，並下載最新版本：
@@ -172,6 +180,8 @@ MAMP 是一款免費的本地端伺服器架設工具，它能在 macOS、Window
 現在，我們要透過 MAMP，安裝 WordPress，讓 WordPress 能在自己電腦中運行。
 
 [`^TOP^`](#)
+
+<br />
 
 ## 使用 MAMP 安裝 WordPress
 

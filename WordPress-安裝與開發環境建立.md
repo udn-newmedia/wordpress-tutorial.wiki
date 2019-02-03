@@ -39,33 +39,33 @@ MAMP 是一款免費的本地伺服器架設工具，它能運行在 macOS 和 W
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/1.png)
 
-_圖 1_
+[ 圖 1 ]
 
 接著進到下載頁面，選擇下載 Windows 版本：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/2.png)
 
-_圖 2_
+[ 圖 2 ]
 
 下載完畢後，雙擊 exe 檔，會進入到安裝頁面：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/3.png)
 
-_圖 3_
+[ 圖 3 ]
 
-預設勾選「MAMP PRO」、「Install Apple Bonjour」，可以取消。
+預設勾選「MAMP PRO」、「Install Apple Bonjour」，你可以將它們取消。
 
-接著按「Next >」：
+然後按「Next >」：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/4.png)
 
-_圖 4_
+[ 圖 4 ]
 
 點選「I accept the agreement」，接著按「Next >」：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/5.png)
 
-_圖 5_
+[ 圖 5 ]
 
 軟體預設安裝到「C:\MAMP」，也可以按旁邊的「Browse…」選擇安裝到其它地方。
 
@@ -73,41 +73,41 @@ _圖 5_
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/6.png)
 
-_圖 6_
+[ 圖 6 ]
 
 到達這個頁面後，直接按「Next >」：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/7.png)
 
-_圖 7_
+[ 圖 7 ]
 
 這頁會問你要不要在桌面建立 MAMP 圖示。
 
-預設是勾選，如果取消，當你要啟用軟體時，就要去原本安裝軟體的地方（預設是「C:\MAMP」，見「圖 6」），這樣比較麻煩。
+預設是勾選，如果取消，當你要啟用軟體，就要去原本安裝軟體的地方（預設是「C:\MAMP」，見「圖 6」），這樣比較麻煩。
 
 勾選完後，按「Next >」：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/8.png)
 
-_圖 8_
+[ 圖 8 ]
 
 到下一頁後，直接按「Install」：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/9.png)
 
-_圖 9_
+[ 圖 9 ]
 
 電腦就會開始安裝囉！
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/10.png)
 
-_圖 10_
+[ 圖 10 ]
 
 等綠色進度條跑完，就會出現這個頁面，按下「Finish」，你就安裝完成了：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/11.png)
 
-_圖 11_
+[ 圖 11 ]
 
 這時，你會發現桌面多了一個 MAMP 圖示。如果沒有，就代表你剛剛在「圖 8」取消勾選了「Create a desktop icon」。
 
@@ -115,7 +115,7 @@ _圖 11_
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/12.png)
 
-_圖 12_
+[ 圖 12 ]
 
 預設情況下，MAMP 會自動幫你打開 Apache Server 和 MySQL Server。
 
@@ -133,27 +133,27 @@ _圖 12_
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/13.png)
 
-_圖 13_
+[ 圖 13 ]
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/14.png)
 
-_圖 14_
+[ 圖 14 ]
 
 下載完畢後，先解壓縮 zip 檔：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/15.png)
 
-_圖 15_
+[ 圖 15 ]
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/16.png)
 
-_圖 16_
+[ 圖 16 ]
 
 解壓縮完後，電腦會自動跳出一個解壓縮後的文件夾，直接將此文件夾拉到桌面：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/17.png)
 
-_圖 17_
+[ 圖 17 ]
 
 現在，我們要透過 MAMP，安裝 WordPress，讓 WordPress 能在自己電腦中運行。
 
@@ -165,11 +165,11 @@ _圖 17_
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/18.png)
 
-_圖 18_
+[ 圖 18 ]
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/19.png)
 
-_圖 19_
+[ 圖 19 ]
 
 把第一個選項「Start Servers when starting MAMP」的勾選取消，下次啟動 MAMP 時，它就不會自動幫你打開 Server 了。
 
@@ -179,7 +179,7 @@ _圖 19_
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/20.png)
 
-_圖 20_
+[ 圖 20 ]
 
 [Port](http://dsa.dsc.com.tw/KM/KMItem.aspx?s=0000000212)，中文叫「連接埠」，你可以把它想像成是一個房屋的門口，你必須透過這個門口，才能看到某些資料。一個房屋可以有好多門口，所以 port 也有好幾個；而一個 port 只能給一個 server 使用。
 
@@ -187,7 +187,7 @@ _圖 20_
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/21.png)
 
-_圖 21_
+[ 圖 21 ]
 
 Apache 的 port 被改成 8888，MySQL 則被改成 8889。**注意，以下教學將會使用「圖 21」的 port 號碼。**
 
@@ -197,7 +197,7 @@ Apache 的 port 被改成 8888，MySQL 則被改成 8889。**注意，以下教�
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/22.png)
 
-_圖 22_
+[ 圖 22 ]
 
 從「圖 22」可以看到，我們現在所使用的 WebServer 是 Apache，Document Root 則在「C:\MAMP\htdocs」。
 
@@ -205,7 +205,7 @@ _圖 22_
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/23.png)
 
-_圖 23_
+[ 圖 23 ]
 
 該做的設定都做完囉！點擊左下角的「OK」。
 
@@ -215,31 +215,31 @@ _圖 23_
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/24.png)
 
-_圖 24_
+[ 圖 24 ]
 
 嗯？要怎麼進到 WordPress 安裝頁面呢？請看上方網址列，你應該會看到：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/25.png)
 
-_圖 25_
+[ 圖 25 ]
 
 有沒有發現 8888 就是我們剛剛為 Apache 設定的 port 號？把這行網址改成「localhost:8888」，你就會看到 WordPress 的安裝頁面囉！它長這樣：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/26.png)
 
-_圖 26_
+[ 圖 26 ]
 
 一開始 WordPress 會叫你先挑選語言。捲到最底，選擇「繁體中文」，然後按下「繼續」，就會進入到這個頁面：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/27.png)
 
-_圖 27_
+[ 圖 27 ]
 
 直接按下「衝吧！」，你會看到：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/28.png)
 
-_圖 28_
+[ 圖 28 ]
 
 接下來的步驟相當重要。
 
@@ -249,31 +249,31 @@ _圖 28_
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/29.png)
 
-_圖 29_
+[ 圖 29 ]
 
 現在，我們要來創建一個資料庫。從上方導覽列中找到「Databases」，點下去：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/30.png)
 
-_圖 30_
+[ 圖 30 ]
 
 在「Create database」下方欄位填上資料庫名稱（本教學使用「demo」這個名稱，你可以取你自己喜歡的名字）。填完後，按右方的「Create」按鈕，一個新的資料庫就建立囉：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/31.png)
 
-_圖 31_
+[ 圖 31 ]
 
 電腦會自動進到你剛創建的資料庫。什麼事都不用做，直接按最左上方藍黃色的「phpMyAdmin」標題回到首頁。然後從上方導覽列中找到「User accounts」，點下去，你會看到：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/32.png)
 
-_圖 32_
+[ 圖 32 ]
 
 現在，我們要來新增一個使用者。請你點擊「圖 32」紅框處的「Add user account」，你會進到設定使用者的頁面：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/33.png)
 
-_圖 33_
+[ 圖 33 ]
 
 請見「圖 33」的紅框處。
 
@@ -289,19 +289,19 @@ _圖 33_
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/34.png)
 
-_圖 34_
+[ 圖 34 ]
 
 點擊「Check all」藍色字，給予使用者最高權限。接著，往下捲到最底，最右下方有一個「Go」，按下去，你就成功新增一個使用者了：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/35.png)
 
-_圖 35_
+[ 圖 35] 
 
 再按一次導覽列中的「User accounts」，你會看到自己剛新增的使用者出現在使用者帳戶欄位中：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/36.png)
 
-_圖 36_
+[ 圖 36 ]
 
 已經快要完成了！切換到我們剛才先暫時不動的 WordPress 安裝頁面（見「圖 28」），接著：
 
@@ -313,19 +313,19 @@ _圖 36_
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/37.png)
 
-_圖 37_
+[ 圖 37 ]
 
 然後按下「傳送」，等幾秒鐘，你就會看到：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/38.png)
 
-_圖 38_
+[ 圖 38 ]
 
 然後按下「執行安裝」：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/39.png)
 
-_圖 39_
+[ 圖 39 ]
 
 離安裝完成只剩最後一哩路了！
 
@@ -335,13 +335,13 @@ _圖 39_
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/40.png)
 
-_圖 40_
+[ 圖 40 ]
 
 填寫完畢後，按下「安裝 WordPress」，等待片刻，一個新的網站就建立起來啦！
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/41.png)
 
-_圖 41_
+[ 圖 41 ]
 
 咦……但，網站在哪？
 
@@ -349,23 +349,23 @@ _圖 41_
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/42.png)
 
-_圖 42_
+[ 圖 42 ]
 
 一個漂亮的網站出現在眼前──大功告成！
 
-在結束本章之前，我們要再學習怎麼進入後台。
+在結束本章之前，我們再學習怎麼進入後台。
 
 到網址列打上「localhost:8888/wp-admin」，你會進到登入頁面：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/43.png)
 
-_圖 43_
+[ 圖 43 ]
 
 打上你剛剛在 WordPress 安裝時設定的使用者名稱與密碼（見「圖 39」），按下「登入」：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/44.png)
 
-_圖 44_
+[ 圖 44 ]
 
 這就是 WordPress 的後台，功能相當多。你可以試著自己新增一個文章或頁面，或玩玩其它功能（比如「工具」或「設定」），熟悉一下後台介面。
 

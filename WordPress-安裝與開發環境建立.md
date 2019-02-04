@@ -1,18 +1,18 @@
 ```
-2019/2/3 yeefun
+2019/2/3 @yeefun
+---
+MAMP 版本：4.1.0
+WordPress 版本：5.0.3
 ```
 
-萬事起頭難。安裝與開發環境建立的過程常常十分繁瑣、地雷多，讓許多初學者望而生畏，終於放棄。
+<br />
 
 讀完本章，你將學會：
 
 - 在本地端建立 WordPress 開發環境的原因；
 - 如何安裝 MAMP 架站工具，並利用 MAMP 安裝 WordPress。
 
-```
-MAMP 版本：4.1.0
-WordPress 版本：5.0.3
-```
+<br />
 
 ### 目錄
 
@@ -20,27 +20,27 @@ WordPress 版本：5.0.3
 - [安裝 MAMP](#%E5%AE%89%E8%A3%9D-mamp)
 - [下載 WordPress](#%E4%B8%8B%E8%BC%89-wordpress)
 - [使用 MAMP 安裝 WordPress](#%E4%BD%BF%E7%94%A8-mamp-%E5%AE%89%E8%A3%9D-wordpress)
-　　
+
 <br />
 
 ## 在自己電腦架設 WordPress 開發環境？為什麼？
 
 在開始製作佈景主題前，我們要先在自己電腦（本地端）上架設好 WordPress 開發環境。
 
-一般來說，我們為了讓自己的網站能被其他人看到，除了購買網址，也會買一個[虛擬主機](http://www.blogfuntw.com/2013/04/web-hosting/)，並將 WordPress 檔案上傳到這個主機，而這個主機會提供 WordPress 所需的環境。
+一般來說，我們為了讓自己的網站能被別人看到，除了購買網址，也會買一個[虛擬主機](http://www.blogfuntw.com/2013/04/web-hosting/)，並將 WordPress 檔案上傳到這個主機，而這個主機會提供 WordPress 所需的環境。
 
-問題來了，如果最終 WordPress 檔都要上傳到遠端的虛擬主機，那為什麼還要在自己電腦架好開發環境呢？別人又看不到在本地端開啟的網站，究竟目的是什麼？
+問題來了，如果最終 WordPress 檔都要上傳到遠端的虛擬主機，那在自己電腦架設開發環境的目的是什麼？畢竟，別人又看不到在本地端開啟的網站。
 
-這是因為：
+原因是：
 
-- 將檔案上傳到遠端主機需要時間，若程式修改太多次，會浪費很多時間在上傳；
-- 放在網路上給別人看的網站應該是完好無缺的，所以我們會在本地端修改、測試，確認程式都沒有錯誤後，才上傳正式版本到虛擬主機。
+* 將檔案上傳到遠端主機需要時間，若程式常常修改，會浪費很多時間在上傳上；
+* 放在網路上給別人看的網站應該是完好無缺的，所以我們會在本地端修改、測試，確認代碼都沒有錯誤後，才上傳正式版本到虛擬主機。
 
 既然如此，那 WordPress 需要什麼樣的開發環境？
 
 主要有[網頁伺服器](https://zh.wikipedia.org/wiki/%E7%B6%B2%E9%A0%81%E4%BC%BA%E6%9C%8D%E5%99%A8)（Web Server）、[資料庫管理系統](https://zh.wikipedia.org/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F)（Database Management System）、[伺服端語言](http://blog.ywpu.me/2015/01/14-server-side-scripting-client-side.html)（Server-side Scripting）。
 
-不過，建立環境是一件相當麻煩的事，所幸已經有軟體幫我們打包好了，它是 MAMP。
+然而，建立環境是一件相當麻煩的事，幸好已經有軟體幫我們打包好了，它是 MAMP。
 
 [`^TOP^`](#)
 
@@ -48,7 +48,7 @@ WordPress 版本：5.0.3
 
 ## 安裝 MAMP
 
-MAMP 是一款免費的本地端伺服器架設工具，它能在 macOS、Windows 雙作業系統運行。
+MAMP 是一款免費的本地端伺服器架設工具，作業系統 macOS 或 Windows，它都能運行。
 
 接下來，我們會在 Windows 運行由 MAMP 提供的 Apache（網頁伺服器）、MySQL（資料庫管理系統）和 PHP（伺服端語言）環境。
 
@@ -75,9 +75,9 @@ MAMP 是一款免費的本地端伺服器架設工具，它能在 macOS、Window
 
 [ 圖 3 ]
 
-預設勾選「MAMP PRO」、「Install Apple Bonjour」，你可以將它們取消。
+此頁面預設安裝其它兩個軟體：MAMP PRO、Apple Bonjour。你可以將它們都取消。
 
-然後按「Next >」：
+選定後，就按「Next >」：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/4.png)
 
@@ -97,7 +97,7 @@ MAMP 是一款免費的本地端伺服器架設工具，它能在 macOS、Window
 
 [ 圖 6 ]
 
-到達這個頁面後，直接按「Next >」：
+到達這個頁面，直接按「Next >」：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/7.png)
 
@@ -105,7 +105,7 @@ MAMP 是一款免費的本地端伺服器架設工具，它能在 macOS、Window
 
 這頁會問你要不要在桌面建立 MAMP 圖示。
 
-預設是勾選，如果取消，當你要啟用軟體，就要去原本安裝軟體的地方（預設是「C:\MAMP」，見「圖 6」），這樣比較麻煩。
+預設是勾選，如果取消，當你要啟用軟體，就要去原本安裝軟體的地方（預設是「C:\MAMP」，見「圖 6」）尋找，這樣比較麻煩。
 
 勾選完後，按「Next >」：
 
@@ -113,7 +113,7 @@ MAMP 是一款免費的本地端伺服器架設工具，它能在 macOS、Window
 
 [ 圖 8 ]
 
-到下一頁後，直接按「Install」：
+到下一頁，直接按「Install」：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/9.png)
 
@@ -125,7 +125,7 @@ MAMP 是一款免費的本地端伺服器架設工具，它能在 macOS、Window
 
 [ 圖 10 ]
 
-等綠色進度條跑完，就會出現這個頁面，按下「Finish」，你就安裝完成了：
+等綠色進度條跑完，會出現這個頁面，按下「Finish」，你就安裝完成了：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/11.png)
 
@@ -143,7 +143,7 @@ MAMP 是一款免費的本地端伺服器架設工具，它能在 macOS、Window
 
 怎麼知道它們被打開了？請看右上角，有沒有看到「Apache Server」、「MySQL Server」這兩行字？這兩行字旁邊是不是都有綠色圓點？如果沒有，就代表它沒被開啟。
 
-那怎麼把它們關掉？按下中間三個圖示的最右邊圖示「Stop Servers」。
+那怎麼把它們關掉？按下中間三個圖示的最右邊「Stop Servers」。
 
 到此，MAMP 安裝暫時告一段落，等等我們還會使用到它。現在，我們要來下載 WordPress。
 
@@ -173,7 +173,7 @@ MAMP 是一款免費的本地端伺服器架設工具，它能在 macOS、Window
 
 [ 圖 16 ]
 
-解壓縮完後，電腦會自動跳出一個解壓縮後的文件夾，直接將此文件夾拉到桌面：
+解壓縮完後，電腦會自動跳出一個解壓縮過後的資料夾，直接將此資料夾拉到桌面：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/17.png)
 
@@ -199,7 +199,7 @@ MAMP 是一款免費的本地端伺服器架設工具，它能在 macOS、Window
 
 把第一個選項「Start Servers when starting MAMP」的勾選取消，下次啟動 MAMP 時，它就不會自動幫你打開 Server 了。
 
-繼續停在這頁！這個「偏好設定」頁還能做很多事，把 WordPress 開發環境架設成功的關鍵就在這。
+繼續停在這頁！這個「偏好設定」頁還能做很多事，成功架設 WordPress 開發環境的關鍵就在這。
 
 現在，請看上方導覽頁，找到「Ports」這行字，按下去：
 
@@ -207,17 +207,15 @@ MAMP 是一款免費的本地端伺服器架設工具，它能在 macOS、Window
 
 [ 圖 20 ]
 
-[Port](http://dsa.dsc.com.tw/KM/KMItem.aspx?s=0000000212)，中文叫「連接埠」，你可以把它想像成是一個房屋的門口，你必須透過這個門口，才能看到某些資料。一個房屋可以有好多門口，所以 port 也有好幾個；而一個 port 只能給一個 server 使用。
+[Port](http://dsa.dsc.com.tw/KM/KMItem.aspx?s=0000000212)，中文叫「連接埠」，你可以把它想像成是一棟屋子的門口，你必須透過這個門口，才能看到某些資料。一棟屋子可以有好幾個門口，所以 port 也有好幾個；而一個 port 只能給一個 server 使用。
 
-從「圖 20」可以看到，Apache 的 port 是 80，MySQL 的 port 是 3306。你可以按下「Set MAMP ports to default」，此時 port 的號碼會被改變：
+從「圖 20」可以看到，Apache 的 port 是 80，MySQL 的 port 是 3306。你可以按下「Set MAMP ports to default」，port 的號碼會被改變：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/21.png)
 
 [ 圖 21 ]
 
 Apache 的 port 被改成 8888，MySQL 則被改成 8889。**注意，以下教學將會使用「圖 21」的 port 號碼。**
-
-
 
 接下來，一樣看上方導覽頁，找到「Web Server」這行字，按下去：
 
@@ -227,7 +225,9 @@ Apache 的 port 被改成 8888，MySQL 則被改成 8889。**注意，以下教�
 
 從「圖 22」可以看到，我們現在所使用的 WebServer 是 Apache，Document Root 則在「C:\MAMP\htdocs」。
 
-重點來了！我們要更改 Document Root，把它連到我們剛剛拉到桌面的 WordPress 資料夾。按下「Select…」，選擇 WordPress 資料夾，按下「確定」：
+重點來了！我們要更改 Document Root，把它連到我們剛剛拉到桌面的 WordPress 資料夾。
+
+按下「Select…」，選擇 WordPress 資料夾，按下「確定」：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/23.png)
 
@@ -235,9 +235,9 @@ Apache 的 port 被改成 8888，MySQL 則被改成 8889。**注意，以下教�
 
 該做的設定都做完囉！點擊左下角的「OK」。
 
-如果你的 server 原本就已經開啟，你會看到它被自動關掉，再重新啟動；如果你原本就沒開，那請你按下最右邊圖示「Start Servers」。
+如果你的 server 原本就已經開啟，你會看到它被自動關掉，再重新啟動；如果你原本就沒開，那請你點擊最右邊的圖示「Start Servers」。
 
-等到 Apache 與 MySQL 的綠圓點都亮起來後，你就可以按下中間三個圖示的最中間圖示「Open WebStart page」，電腦會自動開啟一個網頁。網頁長這樣：
+等到 Apache 與 MySQL 的綠圓點都亮起來後，你就可以按下中間三個圖示的最中間「Open WebStart page」，電腦會自動開啟一個網頁。網頁長這樣：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/24.png)
 
@@ -255,7 +255,7 @@ Apache 的 port 被改成 8888，MySQL 則被改成 8889。**注意，以下教�
 
 [ 圖 26 ]
 
-一開始 WordPress 會叫你先挑選語言。捲到最底，選擇「繁體中文」，然後按下「繼續」，就會進入到這個頁面：
+一開始 WordPress 會叫你先挑選語言。捲到最底，選擇「繁體中文」，然後按下「繼續」，會進入到這個頁面：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/27.png)
 
@@ -269,9 +269,7 @@ Apache 的 port 被改成 8888，MySQL 則被改成 8889。**注意，以下教�
 
 接下來的步驟相當重要。
 
-先不要動這頁。
-
-另開一個新分頁，在網址列打上「localhost:8888/MAMP/」，進入到「圖 24」的畫面，從上方導覽列中找尋「Tools」，點下去，再點「phpMyAdmin」，你會進到管理 MySQL 資料庫的介面：
+先不要動這頁。**另開一個新分頁**，在網址列打上「localhost:8888/MAMP/」，進入到「圖 24」的畫面，從上方導覽列中找尋「Tools」，點下去，再點「phpMyAdmin」，你會進到管理 MySQL 資料庫的介面：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/29.png)
 
@@ -289,7 +287,7 @@ Apache 的 port 被改成 8888，MySQL 則被改成 8889。**注意，以下教�
 
 [ 圖 31 ]
 
-電腦會自動進到你剛創建的資料庫。什麼事都不用做，直接按最左上方藍黃色的「phpMyAdmin」標題回到首頁。然後從上方導覽列中找到「User accounts」，點下去，你會看到：
+電腦會自動進到你剛剛創建的資料庫。什麼事都不用做，直接按最左上方藍黃色的「phpMyAdmin」標題回到首頁。然後從上方導覽列中找到「User accounts」，點下去，你會看到：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/32.png)
 
@@ -307,17 +305,17 @@ Apache 的 port 被改成 8888，MySQL 則被改成 8889。**注意，以下教�
 - 在「Password」填上密碼（本教學使用「admin」，你可以設定你自己喜歡的密碼）；
 - 在「Re-type」欄位再填一次密碼。
 
-把名稱與密碼記起來，我們馬上就會用到。
+把名稱與密碼記下來，我們很快就會用到。
 
 「Host name」的部分，將「Any host」改成「Local」，旁邊的「%」會被自動改成「localhost」。
 
-接著，往下捲到「Global privileges」：
+接著，往下捲到「Global privileges」這行字：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/34.png)
 
 [ 圖 34 ]
 
-點擊「Check all」藍色字，給予使用者最高權限。接著，往下捲到最底，最右下方有一個「Go」，按下去，你就成功新增一個使用者了：
+點擊「Check all」藍色字，給予使用者最高權限。接著，往下捲到最底，最右下方有一個「Go」。按下去，你就成功新增一個使用者了：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/35.png)
 
@@ -341,7 +339,7 @@ Apache 的 port 被改成 8888，MySQL 則被改成 8889。**注意，以下教�
 
 [ 圖 37 ]
 
-然後按下「傳送」，等幾秒鐘，你就會看到：
+然後按下「傳送」，等待幾秒鐘，你會看到：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/38.png)
 
@@ -353,17 +351,17 @@ Apache 的 port 被改成 8888，MySQL 則被改成 8889。**注意，以下教�
 
 [ 圖 39 ]
 
-離安裝完成只剩最後一哩路了！
+離安裝完成只剩最後一哩路！
 
 取好你的網站標題、使用者名稱與密碼（這裡的「使用者名稱」與「密碼」會在進入 WordPress 後台時用到，務必記住），並填上你常用的電子郵件。
 
-「阻擋搜尋引擎索引這個網站」可勾可不勾，如果你只是練習，建議勾選。
+「阻擋搜尋引擎索引這個網站」可勾可不勾，如果這個網站你只是練習，建議勾選。
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/40.png)
 
 [ 圖 40 ]
 
-填寫完畢後，按下「安裝 WordPress」，等待片刻，一個新的網站就建立起來啦！
+填寫完畢後，按下「安裝 WordPress」，等待片刻，一個新的網站就建立起來囉！
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/41.png)
 
@@ -371,28 +369,28 @@ Apache 的 port 被改成 8888，MySQL 則被改成 8889。**注意，以下教�
 
 咦……但，網站在哪？
 
-不用急，把網址列改成「localhost:8888」，按下 Enter：
+別著急，把網址列改成「localhost:8888」，按下 Enter：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/42.png)
 
 [ 圖 42 ]
 
-一個漂亮的網站出現在眼前──大功告成！
+一個漂亮的網站瞬間出現在眼前──大功告成！
 
-在結束本章之前，我們再學習怎麼進入後台。
+在結束本章之前，我們再學習怎麼進入 WordPress 後台。
 
-到網址列打上「localhost:8888/wp-admin」，你會進到登入頁面：
+在網址列打上「localhost:8888/wp-admin」，你會進到登入頁面：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/43.png)
 
 [ 圖 43 ]
 
-打上你剛剛在 WordPress 安裝時設定的使用者名稱與密碼（見「圖 39」），按下「登入」：
+打上你剛剛在安裝 WordPress 時設定的使用者名稱與密碼（見「圖 39」），按下「登入」：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/44.png)
 
 [ 圖 44 ]
 
-這就是 WordPress 的後台，功能相當多。你可以試著自己新增一個文章或頁面，或玩玩其它功能（比如「工具」或「設定」），熟悉一下後台介面。
+這就是 WordPress 的後台，功能相當地多。你可以試著自己新增一個文章或頁面，或玩玩其它功能（比如「工具」或「設定」），熟悉一下後台介面。
 
-大致摸清楚後台的輪廓後，就可以進到下一章，學習怎麼從頭建立一個佈景主題吧！
+大致上摸清楚後台的輪廓後，就可以進到下一章，學習怎麼從頭建立一個佈景主題吧！

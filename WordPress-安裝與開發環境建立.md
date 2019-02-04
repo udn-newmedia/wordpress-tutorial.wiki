@@ -187,7 +187,7 @@ MAMP 是一款免費的本地端伺服器架設工具，作業系統 macOS 或 W
 
 ## 使用 MAMP 安裝 WordPress
 
-首先，開啟 MAMP。前面說到，MAMP 預設會幫你打開 Server。如果你想取消此預設，可以按左上角的「MAMP/Preferences…」，進到「偏好設定」頁面：
+首先，開啟 MAMP。前面說到，MAMP 預設會幫你打開 Server。如果你想取消此預設，可以按左上角的「MAMP → Preferences…」，進到「偏好設定」頁面：
 
 ![](https://github.com/udn-newmedia/wordpress-tutorial/blob/master/%E5%AE%89%E8%A3%9D/img/18.png)
 

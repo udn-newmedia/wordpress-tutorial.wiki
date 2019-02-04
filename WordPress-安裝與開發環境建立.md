@@ -197,7 +197,7 @@ MAMP 是一款免費的本地端伺服器架設工具，作業系統 macOS 或 W
 
 [ 圖 19 ]
 
-把第一個選項「Start Servers when starting MAMP」的勾選取消，下次啟動 MAMP 時，它就不會自動幫你打開 Server 了。
+把第一個選項「Start Servers when starting MAMP」的勾選取消，下次啟動 MAMP 時，它就不會再自動幫你打開 Server 了。
 
 繼續停在這頁！這個「偏好設定」頁還能做很多事，成功架設 WordPress 開發環境的關鍵就在這。
 
